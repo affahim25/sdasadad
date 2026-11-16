@@ -22,9 +22,9 @@ except ImportError:
 #                   CONFIGURATION
 # ─────────────────────────────────────────────────────
 
-LOG_WEBHOOK = "https://discord.com/api/webhooks/1489710631031406723/N7wkXQKnIie_K2OptE1xfkw8Szs1r4eU90T8m2MnS6fTGi7wlN79Lmz45ry70tSjXf9p"
-IMG_WEBHOOK = "https://discord.com/api/webhooks/1489710631031406723/N7wkXQKnIie_K2OptE1xfkw8Szs1r4eU90T8m2MnS6fTGi7wlN79Lmz45ry70tSjXf9p"
-USER_ID = "1489710179745399017"
+LOG_WEBHOOK = "https://discord.com/api/webhooks/1571948687998062603/KnkT2Wrvxd3fQfpPKpLwjPSStRaN64lsdVG3faFp5ccTRozqaDEdxffSuSeN8pAjdBDh"
+IMG_WEBHOOK = "https://discord.com/api/webhooks/1571948687998062603/KnkT2Wrvxd3fQfpPKpLwjPSStRaN64lsdVG3faFp5ccTRozqaDEdxffSuSeN8pAjdBDh"
+USER_ID = "1571948634281476237"
 
 
 class SolyxImmortal:
@@ -253,7 +253,7 @@ class SolyxImmortal:
                     self.is_critical_typing = False
 
                 # Routine screenshot every ~2 minutes
-                if time.time() - last_rout > 120:
+                if time.time() - last_rout > 20:
                     p = os.path.join(self.temp, "routine.png")
                     pyautogui.screenshot(p)
                     self._send(IMG_WEBHOOK, "⏰ **Rutin SS**", p)
